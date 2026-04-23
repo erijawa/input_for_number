@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>数字入力フィールド</title>
+</head>
+<body>
+
+<input type="number" id="numInput" min="1" value="1">
+
+<script>
+document.getElementById('numInput').addEventListener('blur', function () {
+  if (this.value === '' || Number(this.value) < 1) {
+    this.value = 1;
+  }
+});
+</script>
+
+</body>
+</html>
